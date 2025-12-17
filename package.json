@@ -1,0 +1,38 @@
+{
+  "name": "ddd-react-redux",
+  "version": "1.0.0",
+  "description": "Redux Thunk made by DDD team",
+  "main": "dist/ddd-react-redux.mjs",
+  "module": "dist/ddd-react-redux.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "start": "vite",
+    "build": "tsc && vite build && npm run build:types",
+    "build:types": "tsc -p tsconfig.build.json"
+  },
+  "keywords": [
+    "react-redux",
+    "ddd",
+    "frontend",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@robocotik/react": "^1.6.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "^12.0.2",
+    "@types/node": "^24.7.2",
+    "ddd-react": "^1.1.0",
+    "ddd-redux": "^1.0.0",
+    "semantic-release": "^24.2.9",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.1",
+    "vite": "^7.2.7",
+    "vite-plugin-static-copy": "^3.1.4",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
